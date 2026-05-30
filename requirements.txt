@@ -1,0 +1,14 @@
+speechrecognition
+pyttsx3
+pyaudio
+openai
+psutil
+pyautogui
+keyboard
+pywhatkit
+opencv-python
+pycaw
+screen-brightness-control
+PyQt5
+mss
+numpy

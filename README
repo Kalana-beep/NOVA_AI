@@ -1,0 +1,31 @@
+# 🎤 Nova AI – Hands‑Free Desktop Assistant for Windows
+
+**Nova AI** is a fully voice‑controlled desktop assistant for Windows laptops. It runs in the background, listens for the wake word **"Hi Nova"**, and executes laptop commands entirely by voice – no mouse or keyboard required.
+
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)](https://www.microsoft.com/windows)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+## ✨ Features
+
+- 🔈 **Wake word detection** – *"Hi Nova"* activates the assistant
+- 🖥️ **Continuous listening mode** – toggleable via GUI or voice
+- 📂 **Application control** – open/close Chrome, Edge, VS Code, WhatsApp, Teams, Zoom, MongoDB Compass, Notepad, Paint, File Explorer, and more
+- 🌐 **Website automation** – open YouTube, Google, GitHub, or search directly
+- 🔊 **System control** – volume up/down/mute, brightness up/down, shutdown, restart, sleep, lock screen
+- 📁 **File management** – open Downloads/Documents/Desktop/Pictures/Videos, create folders, delete/rename files (with confirmation)
+- 🎵 **Local music player** – play your MP3 files from `~/Music` using voice commands (play, pause, next, previous, shuffle, search by name)
+- 🖼️ **Screen capture** – take screenshots, start/stop screen recording
+- 🤖 **AI chat** – integrated with OpenAI API (optional) for answering questions, coding help, and natural conversation
+- 🧠 **Smart memory** – remembers user preferences and frequently used commands
+- 🎨 **Modern GUI** – colorful PyQt5 dashboard with command history, system monitor, and continuous mode toggle
+- 🛡️ **Safe execution** – dangerous actions (shutdown, delete) require voice confirmation
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Windows 10 / 11
+- Python 3.10 or higher
+- Working microphone
+
